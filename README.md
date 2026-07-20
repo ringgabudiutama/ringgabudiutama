@@ -57,14 +57,6 @@ Saya Fullstack Developer dengan fokus membangun aplikasi web yang cepat, aman, d
 
 ---
 
-### 📊 Statistik GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ganti-username-github&show_icons=true&theme=tokyonight&hide_border=true" width="48%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganti-username-github&layout=compact&theme=tokyonight&hide_border=true" width="48%">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ganti-username-github&theme=tokyonight&hide_border=true" width="60%">
 
 </div>
 

@@ -1,7 +1,7 @@
 <!-- Profil GitHub Ringga Budi Utama · semua gambar di folder assets bergerak (SVG animasi) -->
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Ringga Budi Utama, Full-Stack Developer, UI/UX Designer, Data Analyst, dan MC" width="100%">
+  <img src="./banner.svg" alt="Ringga Budi Utama, Full-Stack Developer, UI/UX Designer, Data Analyst, dan MC" width="100%">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=ringgabudiutama&label=Pengunjung%20profil&color=58A6FF&style=flat-square" alt="Jumlah pengunjung profil">
 </p>
 
-<img src="./assets/garis.svg" width="100%" alt="">
+<img src="./garis.svg" width="100%" alt="">
 
 ### 👨‍💻 Tentang saya
 
@@ -28,19 +28,19 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
 - 💼 Terbuka untuk: **magang, kolaborasi proyek, dan peluang kerja sebagai Full-Stack / Front-End Developer**
 - 🌐 Portofolio: **[ringgabudiutama.netlify.app](https://ringgabudiutama.netlify.app)**
 
-<img src="./assets/garis.svg" width="100%" alt="">
+<img src="./garis.svg" width="100%" alt="">
 
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, Node.js, Java, MySQL, PostgreSQL, Figma, Canva, Git, GitHub, Vercel, Netlify">
+  <img src="./stack.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, Node.js, Java, MySQL, PostgreSQL, Figma, Canva, Git, GitHub, Vercel, Netlify">
 </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,nodejs,java,mysql,postgres,figma,git,github,vercel,netlify&perline=9" alt="Ikon tech stack">
 </p>
 
-<img src="./assets/garis.svg" width="100%" alt="">
+<img src="./garis.svg" width="100%" alt="">
 
 ### 🚀 Proyek pilihan
 
@@ -54,24 +54,24 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
 | 🎭 **Budaya Jombang** · [heritage](https://jombangheritage.netlify.app) · [game](https://batikgame.netlify.app) | Front-end & UI/UX. Jombang Heritage, flipbook budaya, dan dua game batik yang sudah online. | HTML · CSS · JavaScript |
 | 🦐 **SmartShrimpWaste** | UI/UX, tim. Prototipe aplikasi limbah udang. 🏆 Juara 1 Cipta Inovasi TIK. | Prototipe |
 
-<img src="./assets/garis.svg" width="100%" alt="">
+<img src="./garis.svg" width="100%" alt="">
 
 ### 💼 Pengalaman
 
 <p align="center">
-  <img src="./assets/pengalaman.svg" width="100%" alt="Front-End Developer dan Social Media Specialist di PT Eventrue Semarang, Desainer Grafis di PT Sinergi Mediatama, Data Analyst dan Data Entry di PT Fahove Teknologi Indonesia, MC Kuliah Tamu Politeknik Negeri Malang di depan 300 peserta">
+  <img src="./pengalaman.svg" width="100%" alt="Front-End Developer dan Social Media Specialist di PT Eventrue Semarang, Desainer Grafis di PT Sinergi Mediatama, Data Analyst dan Data Entry di PT Fahove Teknologi Indonesia, MC Kuliah Tamu Politeknik Negeri Malang di depan 300 peserta">
 </p>
 
 ### 🤝 Organisasi & kepemimpinan
 
 <p align="center">
-  <img src="./assets/organisasi.svg" width="100%" alt="Ketua pelaksana ITDEC divisi TnD, RnD dan tutor relawan Politeknik Mengajar, narasumber karantina Duta Generasi Indonesia 2024, surveillance audit ISO 9001 14001 45001, ketua pelaksana Perkumpulan Ikram Jombang 2023, sekretaris Remaja Masjid Ar-Ridho 2021 sampai 2024">
+  <img src="./organisasi.svg" width="100%" alt="Ketua pelaksana ITDEC divisi TnD, RnD dan tutor relawan Politeknik Mengajar, narasumber karantina Duta Generasi Indonesia 2024, surveillance audit ISO 9001 14001 45001, ketua pelaksana Perkumpulan Ikram Jombang 2023, sekretaris Remaja Masjid Ar-Ridho 2021 sampai 2024">
 </p>
 
 ### 🏆 Prestasi
 
 <p align="center">
-  <img src="./assets/prestasi.svg" width="100%" alt="Juara 1 BISTECH dan Juara 1 Cipta Inovasi TIK Intercomp Polinema 2026, Juara 1 Speech Intercomp 2025, Wakil V Putera Batik Jombang 2026, Finalis Bintang Politeknik Indonesia 2026, Juara 1 Speech Contest Kresna Institute 2024; total 39 prestasi, medali, dan lomba">
+  <img src="./prestasi.svg" width="100%" alt="Juara 1 BISTECH dan Juara 1 Cipta Inovasi TIK Intercomp Polinema 2026, Juara 1 Speech Intercomp 2025, Wakil V Putera Batik Jombang 2026, Finalis Bintang Politeknik Indonesia 2026, Juara 1 Speech Contest Kresna Institute 2024; total 39 prestasi, medali, dan lomba">
 </p>
 
 <details>
@@ -103,7 +103,7 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
 
 </details>
 
-<img src="./assets/garis.svg" width="100%" alt="">
+<img src="./garis.svg" width="100%" alt="">
 
 ### 🐍 Kontribusi saya dimakan ular
 
@@ -115,5 +115,5 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
 </p>
 
 <p align="center">
-  <img src="./assets/penutup.svg" width="100%" alt="Terima kasih sudah mampir">
+  <img src="./penutup.svg" width="100%" alt="Terima kasih sudah mampir">
 </p>

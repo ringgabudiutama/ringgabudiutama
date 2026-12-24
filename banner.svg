@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Ringga Budi Utama, Full-Stack Developer, UI/UX Designer, Data Analyst, dan MC">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset=".55" stop-color="#111a33"/><stop offset="1" stop-color="#1a1240"/></linearGradient>
+  <linearGradient id="nama" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF"/><stop offset=".35" stop-color="#7EE787"/><stop offset=".7" stop-color="#D2A8FF"/><stop offset="1" stop-color="#58A6FF"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <radialGradient id="o1"><stop offset="0" stop-color="#58A6FF" stop-opacity=".55"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o2"><stop offset="0" stop-color="#A371F7" stop-opacity=".5"/><stop offset="1" stop-color="#A371F7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o3"><stop offset="0" stop-color="#3FB950" stop-opacity=".4"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+  <clipPath id="kartu"><rect width="1200" height="430" rx="22"/></clipPath>
+  <clipPath id="ketik"><rect x="60" y="214" width="0" height="46"><animate attributeName="width" values="0;520;520;0;0" keyTimes="0;.3;.75;.9;1" dur="3.2s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<style>
+  .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+  .m{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+  .orb1{animation:g1 14s ease-in-out infinite}.orb2{animation:g2 16s ease-in-out infinite}.orb3{animation:g3 12s ease-in-out infinite}
+  @keyframes g1{50%{transform:translate(120px,60px)}}@keyframes g2{50%{transform:translate(-140px,-40px)}}@keyframes g3{50%{transform:translate(60px,-70px)}}
+  .grid{animation:gr 8s linear infinite}@keyframes gr{to{transform:translate(-40px,-40px)}}
+  .muncul{opacity:0;animation:muncul .8s ease forwards}
+  @keyframes muncul{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  .d1{animation-delay:.2s}.d2{animation-delay:.5s}.d3{animation-delay:.8s}.d4{animation-delay:1.1s}
+  .peran{opacity:0;animation:peran 12.8s infinite}
+  .p1{animation-delay:0s}.p2{animation-delay:3.2s}.p3{animation-delay:6.4s}.p4{animation-delay:9.6s}
+  @keyframes peran{0%{opacity:1}24.9%{opacity:1}25%,100%{opacity:0}}
+  .kursor{animation:kedip 1s steps(1) infinite}@keyframes kedip{50%{opacity:0}}
+  .baris{opacity:0;animation:baris 12s infinite}
+  .b1{animation-delay:.4s}.b2{animation-delay:.9s}.b3{animation-delay:1.4s}.b4{animation-delay:1.9s}.b5{animation-delay:2.4s}.b6{animation-delay:2.9s}.b7{animation-delay:3.6s}.b8{animation-delay:4.2s}
+  @keyframes baris{0%{opacity:0;transform:translateX(-8px)}4%,88%{opacity:1;transform:translateX(0)}96%,100%{opacity:0}}
+  .chip{animation:apung 5s ease-in-out infinite}
+  .c2{animation-delay:-1s}.c3{animation-delay:-2s}.c4{animation-delay:-3s}.c5{animation-delay:-4s}.c6{animation-delay:-2.5s}
+  @keyframes apung{50%{transform:translateY(-10px)}}
+  .titik{animation:denyut 2s ease-in-out infinite}@keyframes denyut{50%{opacity:.35}}
+  .garis{stroke-dasharray:6 10;animation:alir 1.2s linear infinite}@keyframes alir{to{stroke-dashoffset:-32}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.muncul,.baris{opacity:1}.peran{opacity:0}.p1{opacity:1}}
+</style>
+<g clip-path="url(#kartu)">
+  <rect width="1200" height="430" fill="url(#bg)"/>
+  <rect class="grid" x="0" y="0" width="1280" height="520" fill="url(#grid)"/>
+  <circle class="orb1" cx="160" cy="90" r="220" fill="url(#o1)"/>
+  <circle class="orb2" cx="1050" cy="330" r="240" fill="url(#o2)"/>
+  <circle class="orb3" cx="640" cy="420" r="200" fill="url(#o3)"/>
+
+  <!-- kiri: nama & peran -->
+  <g class="f">
+    <g class="muncul d1"><rect x="60" y="64" width="210" height="32" rx="16" fill="#3FB950" fill-opacity=".12" stroke="#3FB950" stroke-opacity=".5"/>
+      <circle class="titik" cx="80" cy="80" r="5" fill="#3FB950"/><text x="94" y="85" font-size="14" fill="#7EE787" font-weight="600">Terbuka untuk kolaborasi</text></g>
+    <text class="muncul d2" x="60" y="140" font-size="22" fill="#8B949E">Halo, saya 👋</text>
+    <text class="muncul d3" x="58" y="198" font-size="54" font-weight="800" fill="url(#nama)">Ringga Budi Utama</text>
+    <g clip-path="url(#ketik)" font-size="30" font-weight="700">
+      <text class="peran p1" x="60" y="248" fill="#58A6FF">&lt;Full-Stack Developer /&gt;</text>
+      <text class="peran p2" x="60" y="248" fill="#D2A8FF">UI/UX Designer ✦</text>
+      <text class="peran p3" x="60" y="248" fill="#7EE787">Data Analyst &amp; Data Entry 📊</text>
+      <text class="peran p4" x="60" y="248" fill="#FFA657">MC &amp; Public Speaker 🎤</text>
+    </g>
+    <text class="muncul d4" x="60" y="300" font-size="17" fill="#C9D1D9">Membangun produk end-to-end: dari skema database,</text>
+    <text class="muncul d4" x="60" y="326" font-size="17" fill="#C9D1D9">API, sampai antarmuka yang rapi dan enak dipakai.</text>
+    <g class="muncul d4" font-size="14" fill="#8B949E"><text x="60" y="372">📍 Malang</text><text x="150" y="372">🎓 D-IV Teknik Informatika (Kelas Internasional), Polinema</text></g>
+  </g>
+
+  <!-- kanan: jendela kode -->
+  <g transform="translate(640 54)">
+    <rect width="500" height="300" rx="14" fill="#0D1117" fill-opacity=".92" stroke="#30363D"/>
+    <rect width="500" height="38" rx="14" fill="#161B22"/><rect y="24" width="500" height="14" fill="#161B22"/>
+    <circle cx="22" cy="19" r="6" fill="#FF5F56"/><circle cx="42" cy="19" r="6" fill="#FFBD2E"/><circle cx="62" cy="19" r="6" fill="#27C93F"/>
+    <text class="m" x="250" y="24" font-size="12" fill="#8B949E" text-anchor="middle">ringga.ts</text>
+    <g class="m" font-size="14.5" xml:space="preserve">
+      <text class="baris b1" x="22" y="70"><tspan fill="#FF7B72">const</tspan><tspan fill="#D2A8FF"> ringga</tspan><tspan fill="#C9D1D9"> = {</tspan></text>
+      <text class="baris b2" x="22" y="96"><tspan fill="#C9D1D9">  role: </tspan><tspan fill="#A5D6FF">"Full-Stack Developer"</tspan><tspan fill="#C9D1D9">,</tspan></text>
+      <text class="baris b3" x="22" y="122"><tspan fill="#C9D1D9">  also: [</tspan><tspan fill="#A5D6FF">"UI/UX"</tspan><tspan fill="#C9D1D9">, </tspan><tspan fill="#A5D6FF">"Data Analyst"</tspan><tspan fill="#C9D1D9">, </tspan><tspan fill="#A5D6FF">"MC"</tspan><tspan fill="#C9D1D9">],</tspan></text>
+      <text class="baris b4" x="22" y="148"><tspan fill="#C9D1D9">  stack: [</tspan><tspan fill="#A5D6FF">"Laravel"</tspan><tspan fill="#C9D1D9">, </tspan><tspan fill="#A5D6FF">"React"</tspan><tspan fill="#C9D1D9">, </tspan><tspan fill="#A5D6FF">"PostgreSQL"</tspan><tspan fill="#C9D1D9">],</tspan></text>
+      <text class="baris b5" x="22" y="174"><tspan fill="#C9D1D9">  kelas: </tspan><tspan fill="#A5D6FF">"Internasional"</tspan><tspan fill="#C9D1D9">, speaks: [</tspan><tspan fill="#A5D6FF">"ID"</tspan><tspan fill="#C9D1D9">,</tspan><tspan fill="#A5D6FF">"EN"</tspan><tspan fill="#C9D1D9">],</tspan></text>
+      <text class="baris b6" x="22" y="200"><tspan fill="#C9D1D9">  ipk: </tspan><tspan fill="#79C0FF">3.74</tspan><tspan fill="#C9D1D9">, prestasi: </tspan><tspan fill="#79C0FF">39</tspan><tspan fill="#C9D1D9">,</tspan></text>
+      <text class="baris b7" x="22" y="226"><tspan fill="#C9D1D9">};</tspan></text>
+      <text class="baris b8" x="22" y="260"><tspan fill="#D2A8FF">ringga</tspan><tspan fill="#C9D1D9">.</tspan><tspan fill="#79C0FF">build</tspan><tspan fill="#C9D1D9">(</tspan><tspan fill="#A5D6FF">"ide kamu"</tspan><tspan fill="#C9D1D9">); </tspan><tspan fill="#8B949E">// 🚀</tspan><tspan class="kursor" fill="#58A6FF"> ▍</tspan></text>
+    </g>
+  </g>
+
+  <!-- chip teknologi melayang -->
+  <g class="f" font-size="14" font-weight="700" text-anchor="middle">
+    <g class="chip"><rect x="610" y="372" width="96" height="34" rx="17" fill="#61DAFB" fill-opacity=".1" stroke="#61DAFB" stroke-opacity=".6"/><text x="658" y="394" fill="#61DAFB">React</text></g>
+    <g class="chip c2"><rect x="718" y="372" width="104" height="34" rx="17" fill="#FF2D20" fill-opacity=".1" stroke="#FF6B5E" stroke-opacity=".6"/><text x="770" y="394" fill="#FF8A80">Laravel</text></g>
+    <g class="chip c3"><rect x="834" y="372" width="120" height="34" rx="17" fill="#336791" fill-opacity=".2" stroke="#6FA8DC" stroke-opacity=".7"/><text x="894" y="394" fill="#9CC3E8">PostgreSQL</text></g>
+    <g class="chip c4"><rect x="966" y="372" width="96" height="34" rx="17" fill="#38BDF8" fill-opacity=".1" stroke="#38BDF8" stroke-opacity=".6"/><text x="1014" y="394" fill="#7DD3FC">Tailwind</text></g>
+    <g class="chip c5"><rect x="1074" y="372" width="84" height="34" rx="17" fill="#A259FF" fill-opacity=".12" stroke="#C792FF" stroke-opacity=".6"/><text x="1116" y="394" fill="#D2A8FF">Figma</text></g>
+  </g>
+  <path class="garis" d="M640 389H600" stroke="#58A6FF" stroke-opacity=".5" stroke-width="2"/>
+</g>
+</svg>

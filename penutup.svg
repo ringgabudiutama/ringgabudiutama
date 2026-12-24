@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Terima kasih sudah mampir">
+<style>
+  .f{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
+  .w1{animation:ombak 9s linear infinite}.w2{animation:ombak 13s linear infinite reverse}.w3{animation:ombak 6s linear infinite}
+  @keyframes ombak{to{transform:translateX(-600px)}}
+  .tx{animation:napas 3s ease-in-out infinite}@keyframes napas{50%{opacity:.75}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="170" fill="none"/>
+<text class="f tx" x="600" y="52" text-anchor="middle" font-size="22" font-weight="700" fill="#8B949E">Terima kasih sudah mampir · Let's build something great 🚀</text>
+<g class="w1" opacity=".35"><path d="M0 110 Q150 80 300 110 T600 110 T900 110 T1200 110 T1500 110 T1800 110 V170 H0Z" fill="#58A6FF"/></g>
+<g class="w2" opacity=".35"><path d="M0 125 Q150 100 300 125 T600 125 T900 125 T1200 125 T1500 125 T1800 125 V170 H0Z" fill="#A371F7"/></g>
+<g class="w3" opacity=".45"><path d="M0 140 Q150 120 300 140 T600 140 T900 140 T1200 140 T1500 140 T1800 140 V170 H0Z" fill="#3FB950"/></g>
+</svg>

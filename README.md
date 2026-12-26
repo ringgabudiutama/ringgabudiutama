@@ -1,83 +1,115 @@
-<!-- Profil GitHub Ringga Budi Utama · semua gambar di folder assets bergerak (SVG animasi) -->
-
 <p align="center">
   <img src="./banner.svg" alt="Ringga Budi Utama, Full-Stack Developer, UI/UX Designer, Data Analyst, dan MC" width="100%">
 </p>
 
 <p align="center">
-  <a href="mailto:ringgabudiutama819@gmail.com"><img src="https://img.shields.io/badge/Email-ringgabudiutama819%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ringgabudiutama"><img src="https://img.shields.io/badge/LinkedIn-Ringga%20Budi%20Utama-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161B22" alt="LinkedIn"></a>
-  <a href="https://ringgabudiutama.netlify.app"><img src="https://img.shields.io/badge/Portofolio-ringgabudiutama.netlify.app-D2A8FF?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="Portofolio"></a>
+  <a href="https://ringgabudiutama.vercel.app"><img src="https://img.shields.io/badge/Portofolio-ringgabudiutama.vercel.app-D2A8FF?style=for-the-badge&labelColor=161B22" alt="Portofolio"></a>
+  <a href="https://www.linkedin.com/in/ringgabudiutama"><img src="https://img.shields.io/badge/LinkedIn-Ringga%20Budi%20Utama-0A66C2?style=for-the-badge&labelColor=161B22" alt="LinkedIn"></a>
+  <a href="mailto:ringgabudiutama819@gmail.com"><img src="https://img.shields.io/badge/Email-ringgabudiutama819%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Email"></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ringgabudiutama&label=Pengunjung%20profil&color=58A6FF&style=flat-square" alt="Jumlah pengunjung profil">
-</p>
+## Tentang saya
+
+Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri Malang**. Saya membuat web dan aplikasi dari rancangan tampilan sampai basis data, memimpin timnya, lalu mempresentasikan hasilnya di depan orang banyak.
+
+- **Terbuka untuk magang dan kerja** sebagai Full-Stack atau Front-End Developer
+- Pernah magang di bidang front-end, media sosial, desain grafis, dan pengolahan data
+- Sudah merancang lebih dari 425 layar prototipe di Figma
+- Nilai A di Desain Antarmuka, Rekayasa Perangkat Lunak, serta Algoritma dan Struktur Data
+- Sedang memperdalam Next.js, Docker, dan AWS
+
+*I am an Informatics Engineering student at Politeknik Negeri Malang, Indonesia. I build web apps from interface design to database, and I am open to internships and junior roles.*
 
 <img src="./garis.svg" width="100%" alt="">
 
-### 👨‍💻 Tentang saya
+## Proyek pilihan
 
-Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri Malang** yang mengerjakan website dari rancangan tampilan sampai basis data. Pernah magang di bidang **front-end, media sosial, desain grafis, dan pengolahan data**. Di luar kode, saya terbiasa **memimpin program dan berbicara di depan umum**, termasuk menjadi **MC kuliah tamu Polinema di depan 300 peserta**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/Karirku-Polinema"><img src="./proyek/karirku.jpg" width="100%" alt="Tampilan KarirKu Polinema"></a><br>
+      <b>KarirKu Polinema</b><br>
+      Sistem karier Career Center Polinema. Project Lead, front-end, dan UI/UX di tim 5 orang.<br>
+      <sub>PHP, PostgreSQL</sub><br>
+      <a href="https://github.com/ringgabudiutama/Karirku-Polinema">Lihat kodenya</a> | <a href="https://karirku-polinema.vercel.app">Buka websitenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/jobora-portal-lowongan"><img src="./proyek/jobora.jpg" width="100%" alt="Tampilan Jobora"></a><br>
+      <b>Jobora</b><br>
+      Portal lowongan kerja dengan perusahaan terverifikasi. Full-stack dan UI/UX.<br>
+      <sub>Next.js, TypeScript, Prisma</sub><br>
+      <a href="https://github.com/ringgabudiutama/jobora-portal-lowongan">Lihat kodenya</a> | <a href="https://karirku-neon.vercel.app">Buka websitenya</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/irit-in-pangan-surplus"><img src="./proyek/iritin.jpg" width="100%" alt="Tampilan Irit.in"></a><br>
+      <b>Irit.in</b><br>
+      Pangan hemat untuk mahasiswa, disiapkan untuk PKM-K. Ketua tim dan full-stack.<br>
+      <sub>PHP, PostgreSQL</sub><br>
+      <a href="https://github.com/ringgabudiutama/irit-in-pangan-surplus">Lihat kodenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/panganova-pangan-surplus"><img src="./proyek/panganova.jpg" width="100%" alt="Tampilan Panganova"></a><br>
+      <b>Panganova</b><br>
+      Belanja pangan surplus dengan asisten AI, tim gabungan Undip dan Polinema. Product Lead dan full-stack.<br>
+      <sub>PHP, PostgreSQL</sub><br>
+      <a href="https://github.com/ringgabudiutama/panganova-pangan-surplus">Lihat kodenya</a> | <a href="https://panganovaa.vercel.app">Buka websitenya</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra"><img src="./proyek/suaramodul.jpg" width="100%" alt="Tampilan SuaraModul"></a><br>
+      <b>SuaraModul</b><br>
+      Mengubah modul hasil scan menjadi teks yang bisa didengar mahasiswa tunanetra. Full-stack.<br>
+      <sub>Next.js, Tesseract OCR</sub><br>
+      <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra">Lihat kodenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim"><img src="./proyek/prediksi.jpg" width="100%" alt="Tampilan Prediksi Pengangguran Jatim"></a><br>
+      <b>Prediksi Pengangguran Jatim</b><br>
+      Menebak angka 2026 untuk 38 daerah dan menguji ketepatannya. Data science.<br>
+      <sub>Python, scikit-learn, D3.js</sub><br>
+      <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim">Lihat kodenya</a>
+    </td>
+  </tr>
+</table>
 
-- 💻 Peran: **Full-Stack Developer · UI/UX Designer · Data Analyst · Data Entry**
-- 🎤 Juga: **MC & public speaker** (Indonesia dan Inggris, bersertifikat)
-- 🎓 Nilai A di **Desain Antarmuka, RPL, serta Algoritma dan Struktur Data**
-- 🎨 Lebih dari **425 layar prototipe UI/UX** di Figma (KarirKu, Panganova, SELAGI, Budidaya Maggot)
-- 🌱 Sedang memperdalam: **Next.js · Docker · AWS**
-- 💼 Terbuka untuk: **magang, kolaborasi proyek, dan peluang kerja sebagai Full-Stack / Front-End Developer**
-- 🌐 Portofolio: **[ringgabudiutama.netlify.app](https://ringgabudiutama.netlify.app)**
+**Proyek lain:** [SELAGI](https://github.com/ringgabudiutama/selagi-pangan-surplus) | [Dashboard Pengangguran Jatim](https://github.com/ringgabudiutama/dashboard-pengangguran-jatim) | [Saji Nusantara](https://github.com/ringgabudiutama/saji-nusantara-catering) | [EnglishKu](https://github.com/ringgabudiutama/englishku-website-kursus) | [Jombang Heritage](https://github.com/ringgabudiutama/jombang-heritage) | [Flipbook Budaya Jombang](https://github.com/ringgabudiutama/flipbook-budaya-jombang)
+
+**Tanpa repo publik:** SI TEBEL, sistem informasi Desa Tebel, Jombang (React, Laravel) | SmartShrimpWaste, prototipe aplikasi limbah udang, Juara 1 Cipta Inovasi TIK | [Game Jelajah Batik Jombang](https://batikgame.netlify.app)
 
 <img src="./garis.svg" width="100%" alt="">
 
-### 🛠️ Tech stack
+## Teknologi
 
 <p align="center">
   <img src="./stack.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, Node.js, Java, MySQL, PostgreSQL, Figma, Canva, Git, GitHub, Vercel, Netlify">
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,nodejs,java,mysql,postgres,figma,git,github,vercel,netlify&perline=9" alt="Ikon tech stack">
-</p>
-
-<img src="./garis.svg" width="100%" alt="">
-
-### 🚀 Proyek pilihan
-
-| Proyek | Peran & isi | Teknologi |
-|---|---|---|
-| 🎓 **KarirKu Polinema** · [demo](https://karirku-polinema.vercel.app) | Front-end & UI/UX, tim 5 orang. Sistem karier dan lowongan untuk Career Center Polinema, sudah diuji coba bersama Career Center. Prototipe 149 layar. | PHP · PostgreSQL · JavaScript |
-| 🌱 **[Irit.in](https://github.com/ringgabudiutama/irit.in)** | Full-stack & UI/UX. Aplikasi untuk PKM: Irit AI, saran potongan harga sesuai tanggal kedaluwarsa, dan dasbor toko. | PHP · PostgreSQL · JavaScript |
-| 🤖 **[Panganova](https://github.com/ringgabudiutama/Panganova)** | Full-stack & UI/UX. Pengembangan dari SELAGI: asisten belanja, pemindaian barcode, laporan penjualan. Prototipe 153 layar. | PHP · PostgreSQL · JavaScript |
-| 🛒 **SELAGI** · [demo](https://selagi.vercel.app) | Full-stack & UI/UX, Tim Arunika. Belanja pangan surplus untuk pembeli dan toko kelontong di Malang. | React · Node.js |
-| 🏡 **SI TEBEL** | Full-stack. Sistem informasi Desa Tebel, Jombang: pengajuan surat, laporan warga, berita, dashboard admin. | React · Tailwind · Laravel |
-| 🎭 **Budaya Jombang** · [heritage](https://jombangheritage.netlify.app) · [game](https://batikgame.netlify.app) | Front-end & UI/UX. Jombang Heritage, flipbook budaya, dan dua game batik yang sudah online. | HTML · CSS · JavaScript |
-| 🦐 **SmartShrimpWaste** | UI/UX, tim. Prototipe aplikasi limbah udang. 🏆 Juara 1 Cipta Inovasi TIK. | Prototipe |
-
-<img src="./garis.svg" width="100%" alt="">
-
-### 💼 Pengalaman
+## Pengalaman
 
 <p align="center">
   <img src="./pengalaman.svg" width="100%" alt="Front-End Developer dan Social Media Specialist di PT Eventrue Semarang, Desainer Grafis di PT Sinergi Mediatama, Data Analyst dan Data Entry di PT Fahove Teknologi Indonesia, MC Kuliah Tamu Politeknik Negeri Malang di depan 300 peserta">
 </p>
 
-### 🤝 Organisasi & kepemimpinan
+## Organisasi dan kepemimpinan
 
 <p align="center">
-  <img src="./organisasi.svg" width="100%" alt="Ketua pelaksana ITDEC divisi TnD, RnD dan tutor relawan Politeknik Mengajar, narasumber karantina Duta Generasi Indonesia 2024, surveillance audit ISO 9001 14001 45001, ketua pelaksana Perkumpulan Ikram Jombang 2023, sekretaris Remaja Masjid Ar-Ridho 2021 sampai 2024">
+  <img src="./organisasi.svg" width="100%" alt="Ketua pelaksana program ITDEC divisi TnD, RnD dan tutor relawan Polinema Mengajar, narasumber karantina Duta Generasi Indonesia 2024, surveillance audit ISO 9001 14001 45001, ketua pelaksana Perkumpulan Ikram Jombang 2023, sekretaris Remaja Masjid Ar-Ridho 2021 sampai 2024">
 </p>
 
-### 🏆 Prestasi
+## Prestasi
 
 <p align="center">
-  <img src="./prestasi.svg" width="100%" alt="Juara 1 BISTECH dan Juara 1 Cipta Inovasi TIK Intercomp Polinema 2026, Juara 1 Speech Intercomp 2025, Wakil V Putera Batik Jombang 2026, Finalis Bintang Politeknik Indonesia 2026, Juara 1 Speech Contest Kresna Institute 2024; total 39 prestasi, medali, dan lomba">
+  <img src="./prestasi.svg" width="100%" alt="Juara 1 BISTECH dan Juara 1 Cipta Inovasi TIK Intercomp Polinema 2026, Juara 1 Speech Intercomp 2025, Wakil V Putera Batik Jombang 2026, Finalis Bintang Politeknik Indonesia 2026, Juara 1 Speech Contest Kresna Institute 2024">
 </p>
 
 <details>
 <summary><b>Lihat semua prestasi dan sertifikat</b></summary>
 
 **Kampus, duta, dan umum**
+- Juara 1 Lomba Business Plan, Muamalah Festival VIII, UIN Maulana Malik Ibrahim Malang (2026)
 - Juara 1 Bisnis Bidang TIK (BISTECH), Intercomp Polinema, tim (2026)
 - Juara 1 Cipta Inovasi Bidang TIK, Intercomp Polinema, tim (2026)
 - Finalis Bintang Politeknik Indonesia (2026)
@@ -104,8 +136,6 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
 </details>
 
 <img src="./garis.svg" width="100%" alt="">
-
-### 🐍 Kontribusi saya dimakan ular
 
 <p align="center">
   <picture>

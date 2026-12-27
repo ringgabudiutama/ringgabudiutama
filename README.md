@@ -13,7 +13,7 @@
 Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri Malang**. Saya membuat web dan aplikasi dari rancangan tampilan sampai basis data, memimpin timnya, lalu mempresentasikan hasilnya di depan orang banyak.
 
 - **Terbuka untuk magang dan kerja** sebagai Full-Stack atau Front-End Developer
-- Pernah magang di bidang front-end, media sosial, desain grafis, dan pengolahan data
+- Pernah magang di bidang media sosial, desain grafis, dan pengolahan data
 - Sudah merancang lebih dari 425 layar prototipe di Figma
 - Nilai A di Desain Antarmuka, Rekayasa Perangkat Lunak, serta Algoritma dan Struktur Data
 - Sedang memperdalam Next.js, Docker, dan AWS
@@ -73,9 +73,41 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim">Lihat kodenya</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/saji-nusantara-catering"><img src="./proyek/saji.jpg" width="100%" alt="Tampilan Saji Nusantara"></a><br>
+      <b>Saji Nusantara</b><br>
+      Restoran dan katering: pesan, bayar, reservasi, dan laporan penjualan. Full-stack dan UI/UX.<br>
+      <sub>Next.js, TypeScript, Prisma</sub><br>
+      <a href="https://github.com/ringgabudiutama/saji-nusantara-catering">Lihat kodenya</a> | <a href="https://saji-nusantara-catering.vercel.app">Buka websitenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/englishku-website-kursus"><img src="./proyek/englishku.jpg" width="100%" alt="Tampilan EnglishKu"></a><br>
+      <b>EnglishKu</b><br>
+      Kursus bahasa Inggris, dari tes level sampai bukti pendaftaran. Full-stack dan UI/UX.<br>
+      <sub>Next.js, TypeScript, Prisma</sub><br>
+      <a href="https://github.com/ringgabudiutama/englishku-website-kursus">Lihat kodenya</a> | <a href="https://englishcourse-two.vercel.app">Buka websitenya</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/jombang-heritage"><img src="./proyek/heritage.jpg" width="100%" alt="Tampilan Jombang Heritage"></a><br>
+      <b>Jombang Heritage</b><br>
+      Budaya Jombang untuk pengunjung luar negeri, dari cerita sampai rute perjalanan. Front-end dan UI/UX.<br>
+      <sub>HTML, CSS, JavaScript</sub><br>
+      <a href="https://github.com/ringgabudiutama/jombang-heritage">Lihat kodenya</a> | <a href="https://jombangheritage.netlify.app">Buka websitenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/rifora-toko-digital"><img src="./proyek/rifora.jpg" width="100%" alt="Tampilan Rifora Premium"></a><br>
+      <b>Rifora Premium</b><br>
+      Katalog paket aplikasi dengan keranjang dan halaman admin. Full-stack dan UI/UX.<br>
+      <sub>Next.js, TypeScript, Prisma</sub><br>
+      <a href="https://github.com/ringgabudiutama/rifora-toko-digital">Lihat kodenya</a>
+    </td>
+  </tr>
 </table>
 
-**Proyek lain:** [SELAGI](https://github.com/ringgabudiutama/selagi-pangan-surplus) | [Dashboard Pengangguran Jatim](https://github.com/ringgabudiutama/dashboard-pengangguran-jatim) | [Saji Nusantara](https://github.com/ringgabudiutama/saji-nusantara-catering) | [EnglishKu](https://github.com/ringgabudiutama/englishku-website-kursus) | [Jombang Heritage](https://github.com/ringgabudiutama/jombang-heritage) | [Flipbook Budaya Jombang](https://github.com/ringgabudiutama/flipbook-budaya-jombang)
+**Proyek lain:** [SELAGI](https://github.com/ringgabudiutama/selagi-pangan-surplus) | [Dashboard Pengangguran Jatim](https://github.com/ringgabudiutama/dashboard-pengangguran-jatim) | [Flipbook Budaya Jombang](https://github.com/ringgabudiutama/flipbook-budaya-jombang)
 
 **Tanpa repo publik:** SI TEBEL, sistem informasi Desa Tebel, Jombang (React, Laravel) | SmartShrimpWaste, prototipe aplikasi limbah udang, Juara 1 Cipta Inovasi TIK | [Game Jelajah Batik Jombang](https://batikgame.netlify.app)
 
@@ -90,7 +122,7 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
 ## Pengalaman
 
 <p align="center">
-  <img src="./pengalaman.svg" width="100%" alt="Front-End Developer dan Social Media Specialist di PT Eventrue Semarang, Desainer Grafis di PT Sinergi Mediatama, Data Analyst dan Data Entry di PT Fahove Teknologi Indonesia, MC Kuliah Tamu Politeknik Negeri Malang di depan 300 peserta">
+  <img src="./pengalaman.svg" width="100%" alt="Project Lead KarirKu Polinema, Social Media Specialist, Copywriter, dan Desainer Grafis di PT Eventrue Semarang, Data Analyst dan Data Entry di PT Fahove Teknologi Indonesia, MC Kuliah Tamu Politeknik Negeri Malang di depan 300 peserta">
 </p>
 
 ## Organisasi dan kepemimpinan

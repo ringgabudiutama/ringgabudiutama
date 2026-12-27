@@ -102,7 +102,7 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <b>Rifora Premium</b><br>
       Katalog paket aplikasi dengan keranjang dan halaman admin. Full-stack dan UI/UX.<br>
       <sub>Next.js, TypeScript, Prisma</sub><br>
-      <a href="https://github.com/ringgabudiutama/rifora-toko-digital">Lihat kodenya</a>
+      <a href="https://github.com/ringgabudiutama/rifora-toko-digital">Lihat kodenya</a> | <a href="https://aplikasi-jual-akun-premium-dyvv.vercel.app">Buka websitenya</a>
     </td>
   </tr>
 </table>

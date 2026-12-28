@@ -59,18 +59,34 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra"><img src="./proyek/suaramodul.jpg" width="100%" alt="Tampilan SuaraModul"></a><br>
-      <b>SuaraModul</b><br>
-      Mengubah modul hasil scan menjadi teks yang bisa didengar mahasiswa tunanetra. Full-stack.<br>
-      <sub>Next.js, Tesseract OCR</sub><br>
-      <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra">Lihat kodenya</a>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim"><img src="./proyek/prediksi.jpg" width="100%" alt="Tampilan Prediksi Pengangguran Jatim"></a><br>
       <b>Prediksi Pengangguran Jatim</b><br>
       Menebak angka 2026 untuk 38 daerah dan menguji ketepatannya. Data science.<br>
       <sub>Python, scikit-learn, D3.js</sub><br>
       <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim">Lihat kodenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/dashboard-pengangguran-jatim"><img src="./proyek/dashboard.jpg" width="100%" alt="Tampilan Dashboard Pengangguran Jatim"></a><br>
+      <b>Dashboard Pengangguran Jatim</b><br>
+      Kondisi kerja di Jawa Timur dari rilis BPS Agustus 2026. Data analyst.<br>
+      <sub>Python, D3.js, JavaScript</sub><br>
+      <a href="https://github.com/ringgabudiutama/dashboard-pengangguran-jatim">Lihat kodenya</a> | <a href="https://dashboard-pengangguran-jatim.vercel.app">Buka websitenya</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/selagi-pangan-surplus"><img src="./proyek/selagi.jpg" width="100%" alt="Tampilan SELAGI"></a><br>
+      <b>SELAGI</b><br>
+      Marketplace pangan surplus untuk toko kelontong dan pembeli di Malang. Product Lead dan full-stack.<br>
+      <sub>React, Node.js, Vite</sub><br>
+      <a href="https://github.com/ringgabudiutama/selagi-pangan-surplus">Lihat kodenya</a> | <a href="https://selagi.vercel.app">Buka websitenya</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra"><img src="./proyek/suaramodul.jpg" width="100%" alt="Tampilan SuaraModul"></a><br>
+      <b>SuaraModul</b><br>
+      Mengubah modul hasil scan menjadi teks yang bisa didengar mahasiswa tunanetra. Full-stack.<br>
+      <sub>Next.js, Tesseract OCR</sub><br>
+      <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra">Lihat kodenya</a>
     </td>
   </tr>
   <tr>
@@ -107,7 +123,7 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
   </tr>
 </table>
 
-**Proyek lain:** [SELAGI](https://github.com/ringgabudiutama/selagi-pangan-surplus) | [Dashboard Pengangguran Jatim](https://github.com/ringgabudiutama/dashboard-pengangguran-jatim) | [Flipbook Budaya Jombang](https://github.com/ringgabudiutama/flipbook-budaya-jombang)
+**Proyek lain:** [Flipbook Budaya Jombang](https://github.com/ringgabudiutama/flipbook-budaya-jombang)
 
 **Tanpa repo publik:** SI TEBEL, sistem informasi Desa Tebel, Jombang (React, Laravel) | SmartShrimpWaste, prototipe aplikasi limbah udang, Juara 1 Cipta Inovasi TIK | [Game Jelajah Batik Jombang](https://batikgame.netlify.app)
 

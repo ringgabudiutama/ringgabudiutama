@@ -43,12 +43,21 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/karvio"><img src="./proyek/karvio.jpg" width="100%" alt="Tampilan Karvio"></a><br>
+      <b>Karvio</b><br>
+      Pembuat CV dan portofolio untuk lulusan SMA, SMK, dan mahasiswa akhir. Ide, UI/UX, dan front-end.<br>
+      <sub>HTML, CSS, JavaScript</sub><br>
+      <a href="https://github.com/ringgabudiutama/karvio">Lihat kodenya</a> | <a href="https://ringgabudiutama.github.io/karvio/">Buka websitenya</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/irit-in-pangan-surplus"><img src="./proyek/iritin.jpg" width="100%" alt="Tampilan Irit.in"></a><br>
       <b>Irit.in</b><br>
       Pangan hemat untuk mahasiswa, disiapkan untuk PKM-K. Ketua tim dan full-stack.<br>
       <sub>PHP, PostgreSQL</sub><br>
       <a href="https://github.com/ringgabudiutama/irit-in-pangan-surplus">Lihat kodenya</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/panganova-pangan-surplus"><img src="./proyek/panganova.jpg" width="100%" alt="Tampilan Panganova"></a><br>
       <b>Panganova</b><br>
@@ -56,8 +65,6 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>PHP, PostgreSQL</sub><br>
       <a href="https://github.com/ringgabudiutama/panganova-pangan-surplus">Lihat kodenya</a> | <a href="https://panganovaa.vercel.app">Buka websitenya</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim"><img src="./proyek/prediksi.jpg" width="100%" alt="Tampilan Prediksi Pengangguran Jatim"></a><br>
       <b>Prediksi Pengangguran Jatim</b><br>
@@ -65,6 +72,8 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>Python, scikit-learn, D3.js</sub><br>
       <a href="https://github.com/ringgabudiutama/prediksi-pengangguran-jatim">Lihat kodenya</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/dashboard-pengangguran-jatim"><img src="./proyek/dashboard.jpg" width="100%" alt="Tampilan Dashboard Pengangguran Jatim"></a><br>
       <b>Dashboard Pengangguran Jatim</b><br>
@@ -72,8 +81,6 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>Python, D3.js, JavaScript</sub><br>
       <a href="https://github.com/ringgabudiutama/dashboard-pengangguran-jatim">Lihat kodenya</a> | <a href="https://dashboard-pengangguran-jatim.vercel.app">Buka websitenya</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/selagi-pangan-surplus"><img src="./proyek/selagi.jpg" width="100%" alt="Tampilan SELAGI"></a><br>
       <b>SELAGI</b><br>
@@ -81,6 +88,8 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>React, Node.js, Vite</sub><br>
       <a href="https://github.com/ringgabudiutama/selagi-pangan-surplus">Lihat kodenya</a> | <a href="https://selagi.vercel.app">Buka websitenya</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra"><img src="./proyek/suaramodul.jpg" width="100%" alt="Tampilan SuaraModul"></a><br>
       <b>SuaraModul</b><br>
@@ -88,8 +97,6 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>Next.js, Tesseract OCR</sub><br>
       <a href="https://github.com/ringgabudiutama/suaramodul-tunanetra">Lihat kodenya</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/saji-nusantara-catering"><img src="./proyek/saji.jpg" width="100%" alt="Tampilan Saji Nusantara"></a><br>
       <b>Saji Nusantara</b><br>
@@ -97,6 +104,8 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>Next.js, TypeScript, Prisma</sub><br>
       <a href="https://github.com/ringgabudiutama/saji-nusantara-catering">Lihat kodenya</a> | <a href="https://saji-nusantara-catering.vercel.app">Buka websitenya</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/englishku-website-kursus"><img src="./proyek/englishku.jpg" width="100%" alt="Tampilan EnglishKu"></a><br>
       <b>EnglishKu</b><br>
@@ -104,8 +113,6 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>Next.js, TypeScript, Prisma</sub><br>
       <a href="https://github.com/ringgabudiutama/englishku-website-kursus">Lihat kodenya</a> | <a href="https://englishcourse-two.vercel.app">Buka websitenya</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/jombang-heritage"><img src="./proyek/heritage.jpg" width="100%" alt="Tampilan Jombang Heritage"></a><br>
       <b>Jombang Heritage</b><br>
@@ -113,6 +120,8 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>HTML, CSS, JavaScript</sub><br>
       <a href="https://github.com/ringgabudiutama/jombang-heritage">Lihat kodenya</a> | <a href="https://jombangheritage.netlify.app">Buka websitenya</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ringgabudiutama/rifora-toko-digital"><img src="./proyek/rifora.jpg" width="100%" alt="Tampilan Rifora Premium"></a><br>
       <b>Rifora Premium</b><br>
@@ -120,10 +129,15 @@ Saya mahasiswa **D-IV Teknik Informatika Kelas Internasional, Politeknik Negeri 
       <sub>Next.js, TypeScript, Prisma</sub><br>
       <a href="https://github.com/ringgabudiutama/rifora-toko-digital">Lihat kodenya</a> | <a href="https://aplikasi-jual-akun-premium-dyvv.vercel.app">Buka websitenya</a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ringgabudiutama/flipbook-budaya-jombang"><img src="./proyek/flipbook.jpg" width="100%" alt="Tampilan Flipbook Budaya Jombang"></a><br>
+      <b>Flipbook Budaya Jombang</b><br>
+      Buku digital tentang lima kesenian rakyat. Front-end, UI/UX, dan penulis isi.<br>
+      <sub>HTML, CSS, JavaScript</sub><br>
+      <a href="https://github.com/ringgabudiutama/flipbook-budaya-jombang">Lihat kodenya</a>
+    </td>
   </tr>
 </table>
-
-**Proyek lain:** [Flipbook Budaya Jombang](https://github.com/ringgabudiutama/flipbook-budaya-jombang)
 
 **Tanpa repo publik:** SI TEBEL, sistem informasi Desa Tebel, Jombang (React, Laravel) | SmartShrimpWaste, prototipe aplikasi limbah udang, Juara 1 Cipta Inovasi TIK | [Game Jelajah Batik Jombang](https://batikgame.netlify.app)
 
